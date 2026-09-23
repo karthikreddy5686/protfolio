@@ -1,7 +1,7 @@
 import React from 'react'
 import { soundFx } from '../utils/audio'
 
-export default function Footer() {
+export default function Footer({ onOpenLegal }) {
   return (
     <footer className="bg-white text-neutral-900 py-10 md:py-12 px-4 sm:px-6 md:px-12 border-t border-neutral-200">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
@@ -38,7 +38,7 @@ export default function Footer() {
         </div>
 
         {/* Clean Navigation */}
-        <nav className="flex items-center gap-8 text-xs font-semibold text-neutral-600">
+        <nav className="flex flex-wrap items-center justify-center md:justify-start gap-x-6 sm:gap-x-7 gap-y-2 text-xs font-semibold text-neutral-600">
           <a href="#home" onClick={() => soundFx.playClick()} className="hover:text-[#ea580c] transition-colors">
             Home
           </a>
@@ -48,6 +48,26 @@ export default function Footer() {
           <a href="#contact" onClick={() => soundFx.playClick()} className="hover:text-[#ea580c] transition-colors">
             Contact
           </a>
+          <button
+            type="button"
+            onClick={() => {
+              soundFx.playClick()
+              if (onOpenLegal) onOpenLegal('terms')
+            }}
+            className="hover:text-[#ea580c] transition-colors cursor-pointer interactive"
+          >
+            Terms &amp; Conditions
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              soundFx.playClick()
+              if (onOpenLegal) onOpenLegal('privacy')
+            }}
+            className="hover:text-[#ea580c] transition-colors cursor-pointer interactive"
+          >
+            Privacy Policy
+          </button>
         </nav>
 
         {/* Copyright */}
