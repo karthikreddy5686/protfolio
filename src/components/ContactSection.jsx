@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { Send, CheckCircle2, Mail, User, Phone, Zap, ShieldCheck, Clock, Globe } from 'lucide-react'
+import { Send, CheckCircle2, Mail, User, Phone, Zap, ShieldCheck, Clock, Globe, MapPin } from 'lucide-react'
 import { soundFx } from '../utils/audio'
 
 export const GOOGLE_FORM_ACTION_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfrfqlB572H6cRESYRcTFyaIaz2dc9yPMSgj_6M5557-ytNbA/formResponse'
@@ -83,7 +83,7 @@ export default function ContactSection() {
                   Project Inquiry Form
                 </h3>
                 <p className="text-xs text-neutral-500 font-normal">
-                  Fill in your details to sync with our client intake database.
+                  All project inquiries are handled exclusively through this form—fill in your details below.
                 </p>
               </div>
 
@@ -153,10 +153,10 @@ export default function ContactSection() {
                     </div>
                   </div>
 
-                  {/* Row 2: Mobile / WhatsApp Number (Mandatory) */}
+                  {/* Row 2: Mobile Number (Mandatory) */}
                   <div>
                     <label className="block text-[10px] font-mono font-bold uppercase tracking-wider text-neutral-700 mb-1">
-                      Mobile / WhatsApp Number <span className="text-[#ea580c]">*</span>
+                      Mobile Number <span className="text-[#ea580c]">*</span>
                     </label>
                     <div className="relative">
                       <input
@@ -164,7 +164,7 @@ export default function ContactSection() {
                         required
                         value={mobileNumber}
                         onChange={(e) => setMobileNumber(e.target.value)}
-                        placeholder="e.g. +91 93905 14374"
+                        placeholder="e.g. +91 98765 43210"
                         className="w-full pl-8 pr-3 py-2 rounded-[4px] bg-neutral-50/70 border border-neutral-300 text-neutral-950 placeholder:text-neutral-400 focus:bg-white focus:outline-none focus:border-neutral-950 transition-all text-xs font-medium shadow-2xs"
                       />
                       <Phone className="w-3 h-3 text-neutral-400 absolute left-2.5 top-2.5" />
@@ -334,6 +334,20 @@ export default function ContactSection() {
                   </h4>
                   <p className="text-[11px] text-neutral-500 mt-0.5 leading-relaxed">
                     Full deployment transfer, repository access, and post-launch maintenance support.
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3">
+                <div className="w-7 h-7 rounded-[4px] bg-neutral-950 text-white flex items-center justify-center shrink-0 mt-0.5 shadow-xs">
+                  <MapPin className="w-3.5 h-3.5 text-white" />
+                </div>
+                <div>
+                  <h4 className="font-display font-bold text-xs sm:text-sm text-neutral-900">
+                    Bangalore, India
+                  </h4>
+                  <p className="text-[11px] text-neutral-500 mt-0.5 leading-relaxed">
+                    Based in Bangalore. Please submit the inquiry form to connect with our team.
                   </p>
                 </div>
               </div>

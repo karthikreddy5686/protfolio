@@ -207,7 +207,7 @@ export default function Navbar() {
               Get Quote →
             </a>
             <p className="text-center text-xs text-neutral-500 font-mono">
-              +91 93905 14374 • REACT J CONNECT
+              REACT J CONNECT • Bangalore, India
             </p>
           </div>
         </div>

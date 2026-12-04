@@ -36,7 +36,7 @@ const testimonials = [
     rating: 5,
     title: 'Our revenue skyrocketed 4.2x within 4 months of launching.',
     content:
-      'We switched from a clunky template to a bespoke headless commerce platform architected by reactj. The instant 1-tap checkout and WhatsApp integration slashed our cart abandonment rate to historic lows. Truly world-class human craftsmanship.',
+      'We switched from a clunky template to a bespoke headless commerce platform architected by reactj. The instant 1-tap checkout slashed our cart abandonment rate to historic lows. Truly world-class human craftsmanship.',
     metric: '₹18 Cr Annual Recurring Revenue',
   },
   {

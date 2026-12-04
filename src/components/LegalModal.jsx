@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-import { X, ShieldCheck, FileText, CheckCircle2, MessageSquare, ExternalLink, Lock } from 'lucide-react'
+import { X, ShieldCheck, FileText, ExternalLink, Lock } from 'lucide-react'
 import { soundFx } from '../utils/audio'
 
 export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange }) {
@@ -50,9 +50,6 @@ export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange
                 <h2 className="font-display font-bold text-lg sm:text-xl text-neutral-950">
                   {activeTab === 'privacy' ? 'Privacy Policy' : 'Terms of Service'}
                 </h2>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 font-semibold flex items-center gap-1">
-                  <CheckCircle2 className="w-3 h-3" /> Meta Compliant
-                </span>
               </div>
               <p className="text-xs text-neutral-500 font-mono">
                 REACT J Software Solutions • Last Updated: September 23, 2026
@@ -115,11 +112,11 @@ export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange
             <div className="space-y-6">
               <div className="p-4 rounded-2xl bg-orange-50/70 border border-orange-200/70 text-neutral-800 text-xs sm:text-sm">
                 <p className="leading-relaxed">
-                  Welcome to <strong>REACT J Software Solutions</strong> (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;). We provide website development, mobile application development, UI/UX design, digital marketing solutions, and automated communication tools. This Privacy Policy describes how we collect, use, disclose, and protect your personal information when you visit our website (
+                  Welcome to <strong>REACT J Software Solutions</strong> (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;). We provide website development, mobile application development, UI/UX design, and digital marketing solutions. This Privacy Policy describes how we collect, use, disclose, and protect your personal information when you visit our website (
                   <a href="https://www.reactj.com" target="_blank" rel="noopener noreferrer" className="text-[#ea580c] font-semibold underline">
                     https://www.reactj.com
                   </a>
-                  ), communicate with us via WhatsApp, or engage our digital services.
+                  ), submit an inquiry through our website form, or engage our digital services.
                 </p>
               </div>
 
@@ -134,13 +131,7 @@ export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange
                 </p>
                 <div className="space-y-2.5 text-xs sm:text-sm">
                   <div className="p-2.5 rounded-xl bg-neutral-50 border border-neutral-100">
-                    <span className="font-semibold text-neutral-900">Direct Contact Information:</span> Name, email address, phone number, billing address, and company details when you submit forms, request quotes, or sign service contracts.
-                  </div>
-                  <div className="p-2.5 rounded-xl bg-emerald-50/50 border border-emerald-100">
-                    <span className="font-semibold text-emerald-950 flex items-center gap-1.5 mb-1">
-                      <MessageSquare className="w-3.5 h-3.5 text-emerald-600" /> WhatsApp &amp; Messaging Data:
-                    </span>
-                    Phone number, sender profile name, conversation history, delivery status receipts, and message content exchanged through our automated WhatsApp Business Cloud API integration.
+                    <span className="font-semibold text-neutral-900">Form Inquiry Information:</span> Name, email address, phone number, reference links, and project details that you voluntarily submit through our website inquiry form.
                   </div>
                   <div className="p-2.5 rounded-xl bg-neutral-50 border border-neutral-100">
                     <span className="font-semibold text-neutral-900">Project &amp; Technical Assets:</span> Design briefs, credentials, source materials, media assets, and analytics data provided by clients for web/app development and digital marketing campaigns.
@@ -162,7 +153,7 @@ export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange
                 </p>
                 <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-neutral-700">
                   <li>Delivering, designing, and maintaining website, app development, UI/UX, and digital marketing deliverables.</li>
-                  <li>Sending automated transactional alerts, project status updates, quotes, and customer support messages via WhatsApp Business API and email.</li>
+                  <li>Responding to project inquiries submitted through our website form and providing quotes and project updates.</li>
                   <li>Invoicing, payment processing, and accounting compliance.</li>
                   <li>Improving website performance, technical functionality, and user experience.</li>
                   <li>Preventing security threats, fraud, and unauthorized system access.</li>
@@ -170,28 +161,9 @@ export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange
               </div>
 
               {/* Section 3 */}
-              <div className="border border-emerald-200 rounded-2xl p-5 bg-emerald-50/30 shadow-xs">
-                <h3 className="font-display font-bold text-base text-emerald-950 mb-3 flex items-center gap-2">
-                  <span className="w-6 h-6 rounded-lg bg-emerald-700 text-white text-xs flex items-center justify-center font-mono">3</span>
-                  WhatsApp Messaging Policy &amp; Consent
-                </h3>
-                <div className="space-y-2.5 text-xs sm:text-sm">
-                  <div className="p-2.5 rounded-xl bg-white border border-emerald-200">
-                    <span className="font-semibold text-emerald-950">Opt-In:</span> We only initiate WhatsApp communications if you have explicitly opted in via our website forms, service agreements, or by directly contacting our official WhatsApp business number.
-                  </div>
-                  <div className="p-2.5 rounded-xl bg-white border border-emerald-200">
-                    <span className="font-semibold text-emerald-950">Types of Messages:</span> Automated communications may include service notifications, appointment confirmations, project milestones, and account support.
-                  </div>
-                  <div className="p-2.5 rounded-xl bg-white border border-emerald-200">
-                    <span className="font-semibold text-emerald-950">Opt-Out:</span> You may stop receiving WhatsApp communications at any time by replying <strong>STOP</strong>, <strong>UNSUBSCRIBE</strong>, or contacting support directly.
-                  </div>
-                </div>
-              </div>
-
-              {/* Section 4 */}
               <div className="border border-neutral-200 rounded-2xl p-5 bg-white shadow-xs">
                 <h3 className="font-display font-bold text-base text-neutral-950 mb-3 flex items-center gap-2">
-                  <span className="w-6 h-6 rounded-lg bg-neutral-900 text-white text-xs flex items-center justify-center font-mono">4</span>
+                  <span className="w-6 h-6 rounded-lg bg-neutral-900 text-white text-xs flex items-center justify-center font-mono">3</span>
                   Data Sharing and Third-Party Processors
                 </h3>
                 <p className="text-xs sm:text-sm text-neutral-600 mb-3">
@@ -203,8 +175,8 @@ export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange
                     Hosting, database, and serverless compute platforms (e.g., Vercel, cloud storage).
                   </div>
                   <div className="p-3 rounded-xl bg-neutral-50 border border-neutral-200">
-                    <span className="font-semibold text-neutral-950 block mb-1">Communication Infrastructure</span>
-                    Meta Platforms, Inc. (WhatsApp Cloud API) to route and deliver automated chat messages.
+                    <span className="font-semibold text-neutral-950 block mb-1">Inquiry Form Processing</span>
+                    Form intake services used solely to securely receive and record submissions from our website.
                   </div>
                   <div className="p-3 rounded-xl bg-neutral-50 border border-neutral-200">
                     <span className="font-semibold text-neutral-950 block mb-1">Payment Gateways</span>
@@ -217,11 +189,11 @@ export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange
                 </div>
               </div>
 
-              {/* Section 5 & 6 */}
+              {/* Section 4 & 5 */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="border border-neutral-200 rounded-2xl p-5 bg-white shadow-xs">
                   <h3 className="font-display font-bold text-base text-neutral-950 mb-2 flex items-center gap-2">
-                    <span className="w-6 h-6 rounded-lg bg-neutral-900 text-white text-xs flex items-center justify-center font-mono">5</span>
+                    <span className="w-6 h-6 rounded-lg bg-neutral-900 text-white text-xs flex items-center justify-center font-mono">4</span>
                     Data Security &amp; Storage
                   </h3>
                   <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
@@ -231,7 +203,7 @@ export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange
 
                 <div className="border border-neutral-200 rounded-2xl p-5 bg-white shadow-xs">
                   <h3 className="font-display font-bold text-base text-neutral-950 mb-2 flex items-center gap-2">
-                    <span className="w-6 h-6 rounded-lg bg-neutral-900 text-white text-xs flex items-center justify-center font-mono">6</span>
+                    <span className="w-6 h-6 rounded-lg bg-neutral-900 text-white text-xs flex items-center justify-center font-mono">5</span>
                     User Rights
                   </h3>
                   <ul className="list-disc pl-5 space-y-1 text-xs sm:text-sm text-neutral-600">
@@ -242,14 +214,14 @@ export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange
                 </div>
               </div>
 
-              {/* Section 7 */}
+              {/* Section 6 */}
               <div className="border border-orange-200 rounded-2xl p-5 bg-orange-50/50 shadow-xs">
                 <h3 className="font-display font-bold text-base text-neutral-950 mb-2 flex items-center gap-2">
-                  <span className="w-6 h-6 rounded-lg bg-[#ea580c] text-white text-xs flex items-center justify-center font-mono">7</span>
+                  <span className="w-6 h-6 rounded-lg bg-[#ea580c] text-white text-xs flex items-center justify-center font-mono">6</span>
                   Contact Us
                 </h3>
                 <p className="text-xs sm:text-sm text-neutral-600 mb-3">
-                  For privacy enquiries, data deletion requests, or questions regarding this policy:
+                  For privacy enquiries, data deletion requests, or questions regarding this policy, please reach out exclusively via our website inquiry form:
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono">
                   <div className="p-2 rounded-lg bg-white border border-orange-200">
@@ -262,13 +234,13 @@ export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange
                     </a>
                   </div>
                   <div className="p-2 rounded-lg bg-white border border-orange-200">
-                    <strong>Email:</strong>{' '}
-                    <a href="mailto:hr@reactj.com" className="text-[#ea580c] underline">
-                      hr@reactj.com
+                    <strong>Inquiries:</strong>{' '}
+                    <a href="#contact" onClick={onClose} className="text-[#ea580c] underline">
+                      Project Inquiry Form Only
                     </a>
                   </div>
                   <div className="p-2 rounded-lg bg-white border border-orange-200">
-                    <strong>Location:</strong> Hyderabad, Telangana, India
+                    <strong>Address:</strong> Bangalore, Karnataka, India
                   </div>
                 </div>
               </div>
@@ -285,7 +257,7 @@ export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange
                   ) or contracting our professional services.
                 </p>
                 <p className="mt-2 text-neutral-600 text-xs">
-                  By accessing our website, engaging our services, or messaging our automated systems, you acknowledge that you have read, understood, and agreed to these Terms.
+                  By accessing our website, submitting an inquiry form, or engaging our services, you acknowledge that you have read, understood, and agreed to these Terms.
                 </p>
               </div>
 
@@ -303,7 +275,7 @@ export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange
                   <li>Mobile Application Development (iOS, Android, Cross-Platform)</li>
                   <li>UI/UX Design, Prototyping, and Design System Architecture</li>
                   <li>Digital Marketing, Search Engine Optimization (SEO), and Growth Campaigns</li>
-                  <li>Automated Business Messaging &amp; System Integrations</li>
+                  <li>Custom API &amp; System Integrations</li>
                 </ul>
                 <p className="text-xs text-neutral-500 italic">
                   Specific deliverables, project timelines, and commercial payment milestones will be outlined in individual Statements of Work (SOW) or formal client proposals.
@@ -347,24 +319,11 @@ export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange
                 </div>
               </div>
 
-              {/* Section 4 */}
-              <div className="border border-emerald-200 rounded-2xl p-5 bg-emerald-50/30 shadow-xs">
-                <h3 className="font-display font-bold text-base text-emerald-950 mb-3 flex items-center gap-2">
-                  <span className="w-6 h-6 rounded-lg bg-emerald-700 text-white text-xs flex items-center justify-center font-mono">4</span>
-                  WhatsApp &amp; Automated Communications
-                </h3>
-                <div className="space-y-2 text-xs sm:text-sm text-neutral-700">
-                  <p>By providing your phone number on our website or communicating with our official business line, you consent to receive customer support, transaction notifications, and project updates via WhatsApp.</p>
-                  <p>You agree not to use our messaging channels to transmit abusive, unlawful, obscene, or fraudulent messages.</p>
-                  <p>We reserve the right to block numbers or terminate automated services for users violating platform communication guidelines.</p>
-                </div>
-              </div>
-
-              {/* Section 5 & 6 */}
+              {/* Section 4 & 5 */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="border border-neutral-200 rounded-2xl p-5 bg-white shadow-xs">
                   <h3 className="font-display font-bold text-base text-neutral-950 mb-2 flex items-center gap-2">
-                    <span className="w-6 h-6 rounded-lg bg-neutral-900 text-white text-xs flex items-center justify-center font-mono">5</span>
+                    <span className="w-6 h-6 rounded-lg bg-neutral-900 text-white text-xs flex items-center justify-center font-mono">4</span>
                     Payments, Fees &amp; Invoicing
                   </h3>
                   <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-neutral-600">
@@ -376,22 +335,22 @@ export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange
 
                 <div className="border border-neutral-200 rounded-2xl p-5 bg-white shadow-xs">
                   <h3 className="font-display font-bold text-base text-neutral-950 mb-2 flex items-center gap-2">
-                    <span className="w-6 h-6 rounded-lg bg-neutral-900 text-white text-xs flex items-center justify-center font-mono">6</span>
+                    <span className="w-6 h-6 rounded-lg bg-neutral-900 text-white text-xs flex items-center justify-center font-mono">5</span>
                     Warranties &amp; Limitation of Liability
                   </h3>
                   <div className="space-y-2 text-xs sm:text-sm text-neutral-600">
                     <p><strong>Service Quality:</strong> We build software to industry best practices and will deliver a defined bug-fix warranty period post-deployment as stated in the project contract.</p>
-                    <p><strong>Third-Party Platforms:</strong> We are not liable for outages, policy adjustments, price changes, or API deprecations imposed by third-party platforms (e.g., Meta/WhatsApp, hosting providers, Google, payment processors).</p>
+                    <p><strong>Third-Party Platforms:</strong> We are not liable for outages, policy adjustments, price changes, or API deprecations imposed by third-party platforms (e.g., hosting providers, Google, payment processors).</p>
                     <p><strong>Maximum Liability:</strong> Total cumulative liability is strictly limited to the amount paid by the Client for the specific service in dispute.</p>
                   </div>
                 </div>
               </div>
 
-              {/* Section 7, 8, 9 */}
+              {/* Section 6, 7, 8 */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 <div className="border border-neutral-200 rounded-2xl p-4 bg-white shadow-xs">
                   <h4 className="font-bold text-xs uppercase tracking-wider text-neutral-900 mb-1.5 flex items-center gap-1.5">
-                    <span className="w-4 h-4 rounded bg-neutral-800 text-white text-[10px] flex items-center justify-center font-mono">7</span>
+                    <span className="w-4 h-4 rounded bg-neutral-800 text-white text-[10px] flex items-center justify-center font-mono">6</span>
                     Termination
                   </h4>
                   <p className="text-xs text-neutral-600 leading-relaxed">
@@ -400,16 +359,16 @@ export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange
                 </div>
                 <div className="border border-neutral-200 rounded-2xl p-4 bg-white shadow-xs">
                   <h4 className="font-bold text-xs uppercase tracking-wider text-neutral-900 mb-1.5 flex items-center gap-1.5">
-                    <span className="w-4 h-4 rounded bg-neutral-800 text-white text-[10px] flex items-center justify-center font-mono">8</span>
+                    <span className="w-4 h-4 rounded bg-neutral-800 text-white text-[10px] flex items-center justify-center font-mono">7</span>
                     Governing Law
                   </h4>
                   <p className="text-xs text-neutral-600 leading-relaxed">
-                    Governed by the laws of India. Exclusive jurisdiction rests with competent courts in Hyderabad, Telangana, India.
+                    Governed by the laws of India. Exclusive jurisdiction rests with competent courts in Bangalore, Karnataka, India.
                   </p>
                 </div>
                 <div className="border border-neutral-200 rounded-2xl p-4 bg-white shadow-xs">
                   <h4 className="font-bold text-xs uppercase tracking-wider text-neutral-900 mb-1.5 flex items-center gap-1.5">
-                    <span className="w-4 h-4 rounded bg-neutral-800 text-white text-[10px] flex items-center justify-center font-mono">9</span>
+                    <span className="w-4 h-4 rounded bg-neutral-800 text-white text-[10px] flex items-center justify-center font-mono">8</span>
                     Modifications
                   </h4>
                   <p className="text-xs text-neutral-600 leading-relaxed">
@@ -418,10 +377,10 @@ export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange
                 </div>
               </div>
 
-              {/* Section 10 */}
+              {/* Section 9 */}
               <div className="border border-blue-200 rounded-2xl p-5 bg-blue-50/50 shadow-xs">
                 <h3 className="font-display font-bold text-base text-neutral-950 mb-2 flex items-center gap-2">
-                  <span className="w-6 h-6 rounded-lg bg-blue-600 text-white text-xs flex items-center justify-center font-mono">10</span>
+                  <span className="w-6 h-6 rounded-lg bg-blue-600 text-white text-xs flex items-center justify-center font-mono">9</span>
                   Contact Information
                 </h3>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono">
@@ -435,13 +394,13 @@ export default function LegalModal({ activeTab = 'privacy', onClose, onTabChange
                     </a>
                   </div>
                   <div className="p-2 rounded-lg bg-white border border-blue-200">
-                    <strong>Email:</strong>{' '}
-                    <a href="mailto:hr@reactj.com" className="text-blue-600 underline">
-                      hr@reactj.com
+                    <strong>Inquiries:</strong>{' '}
+                    <a href="#contact" onClick={onClose} className="text-blue-600 underline">
+                      Project Inquiry Form Only
                     </a>
                   </div>
                   <div className="p-2 rounded-lg bg-white border border-blue-200">
-                    <strong>Location:</strong> Hyderabad, Telangana, India
+                    <strong>Address:</strong> Bangalore, Karnataka, India
                   </div>
                 </div>
               </div>
