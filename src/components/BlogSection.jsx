@@ -33,7 +33,7 @@ export default function BlogSection() {
   return (
     <section id="blogs" className="py-20 md:py-28 px-4 sm:px-6 md:px-12 bg-white relative border-b border-neutral-200/80">
       <div className="max-w-7xl mx-auto">
-        
+
         {/* Header without AI badge */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-16 pb-8 border-b border-neutral-200">
           <div className="max-w-2xl text-left">

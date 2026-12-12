@@ -284,13 +284,9 @@ export default function ContactSection() {
           <div className="md:col-span-5 text-left flex flex-col justify-between space-y-6 pt-1">
             
             <div>
-              <h2 className="font-display font-bold text-2xl sm:text-3xl text-neutral-950 tracking-tight leading-snug mb-3">
+              <h2 className="font-display font-bold text-2xl sm:text-3xl text-neutral-950 tracking-tight leading-snug">
                 Let's engineer something extraordinary together.
               </h2>
-
-              <p className="text-xs sm:text-sm text-neutral-600 font-normal leading-relaxed">
-                Whether you're launching a high-converting web storefront, cross-platform mobile application, UI/UX design system, or technical growth campaign, reactj provides the engineering caliber to take you from concept to market leader.
-              </p>
             </div>
 
             {/* Value Guarantees with Monochrome Black Icons (rounded-[4px]) */}

@@ -163,7 +163,6 @@ export default function Hero() {
         </svg>
       ),
       title: 'Web Development',
-      desc: 'Building fast, responsive and scalable websites that drive results.',
     },
     {
       id: 'app',
@@ -174,7 +173,6 @@ export default function Hero() {
         </svg>
       ),
       title: 'App Development',
-      desc: 'Creating powerful mobile apps for Android and iOS that users love.',
     },
     {
       id: 'uiux',
@@ -184,7 +182,6 @@ export default function Hero() {
         </svg>
       ),
       title: 'UI/UX Design',
-      desc: 'Designing intuitive, engaging and user-centered experiences that connect.',
     },
     {
       id: 'marketing',
@@ -195,7 +192,6 @@ export default function Hero() {
         </svg>
       ),
       title: 'Digital Marketing',
-      desc: 'Driving traffic, building brand presence and generating measurable growth.',
     },
   ]
 
@@ -215,16 +211,11 @@ export default function Hero() {
           <div className="md:col-span-5 lg:col-span-4 flex flex-col justify-center text-left pt-1 md:pt-2 lg:pt-3">
             
             {/* Big Bold Headline: We Design. We Develop. We Grow. */}
-            <h1 className="font-display font-black text-3xl sm:text-4xl md:text-[42px] lg:text-[48px] text-neutral-950 tracking-tight leading-[1.06] mb-3">
+            <h1 className="font-display font-black text-3xl sm:text-4xl md:text-[42px] lg:text-[48px] text-neutral-950 tracking-tight leading-[1.06] mb-5 sm:mb-6">
               We Design.<br />
               We Develop.<br />
               We Grow.
             </h1>
-
-            {/* Subtitle */}
-            <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed mb-4 sm:mb-5 font-sans max-w-sm">
-              We build digital experiences that are beautiful, functional, and impactful from idea to growth.
-            </p>
 
             {/* Action Buttons (rounded-[4px]) */}
             <div className="flex items-center gap-3 mb-5 sm:mb-6">
@@ -339,7 +330,7 @@ export default function Hero() {
                   onMouseEnter={() => soundFx.playHover()}
                   className="flex flex-col p-2.5 sm:p-3 sm:p-3.5 rounded-[4px] bg-white border border-neutral-200/90 hover:border-[#ea580c] hover:bg-orange-50/40 hover:shadow-md hover:shadow-orange-500/10 hover:-translate-y-0.5 transition-all duration-300 group text-left relative cursor-pointer"
                 >
-                  <div className="flex items-center gap-1.5 sm:gap-2 mb-1 sm:mb-1.5 text-neutral-900 group-hover:text-[#ea580c] transition-colors duration-200">
+                  <div className="flex items-center gap-1.5 sm:gap-2 text-neutral-900 group-hover:text-[#ea580c] transition-colors duration-200">
                     <span className="p-1 sm:p-1.5 rounded-[4px] bg-neutral-50 border border-neutral-200 text-neutral-800 group-hover:border-orange-300 group-hover:bg-[#ea580c] group-hover:text-white transition-all duration-300 shadow-2xs shrink-0">
                       {item.icon}
                     </span>
@@ -347,9 +338,6 @@ export default function Hero() {
                       {item.title}
                     </h3>
                   </div>
-                  <p className="text-[10px] sm:text-[11px] text-neutral-600 group-hover:text-neutral-700 leading-relaxed font-sans transition-colors line-clamp-2 sm:line-clamp-none">
-                    {item.desc}
-                  </p>
                 </a>
               ))}
             </div>

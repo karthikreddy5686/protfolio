@@ -7,17 +7,14 @@ export default function AboutSection() {
     {
       icon: <Zap className="w-4 h-4 text-[#ff5500]" />,
       title: 'High-Velocity Sprints',
-      desc: 'Rapid 1-2 week cycles with live weekly demo releases and zero bureaucratic friction.',
     },
     {
       icon: <Code2 className="w-4 h-4 text-[#ff5500]" />,
       title: 'Engineering Precision',
-      desc: 'Next.js 15, React, and scalable micro-architectures with 95+ Core Web Vitals.',
     },
     {
       icon: <TrendingUp className="w-4 h-4 text-[#ff5500]" />,
       title: 'Growth-Driven Code',
-      desc: 'Embedded technical SEO, user telemetry, and conversion funnels from day one.',
     },
   ]
 
@@ -44,12 +41,9 @@ export default function AboutSection() {
                   ABOUT REACT J CONNECT
                 </span>
               </div>
-              <h2 className="font-display font-black text-2xl sm:text-3xl md:text-4xl text-neutral-950 tracking-tight leading-tight mb-3">
+              <h2 className="font-display font-black text-2xl sm:text-3xl md:text-4xl text-neutral-950 tracking-tight leading-tight">
                 We engineer digital products with speed, precision, and purpose.
               </h2>
-              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed font-sans max-w-xl">
-                A full-stack engineering and digital growth studio partnering with founders and scale-ups to design, build, and ship high-performance digital products that drive measurable business outcomes.
-              </p>
             </div>
 
             {/* 3 Compact Feature Pillars */}
@@ -63,12 +57,9 @@ export default function AboutSection() {
                   <div className="w-7 h-7 rounded-[4px] bg-white border border-neutral-200/90 flex items-center justify-center mb-2.5 shadow-2xs group-hover:scale-105 transition-transform">
                     {item.icon}
                   </div>
-                  <h3 className="font-display font-bold text-xs sm:text-sm text-neutral-950 mb-1 leading-snug">
+                  <h3 className="font-display font-bold text-xs sm:text-sm text-neutral-950 leading-snug">
                     {item.title}
                   </h3>
-                  <p className="text-[11px] text-neutral-600 leading-normal font-sans">
-                    {item.desc}
-                  </p>
                 </div>
               ))}
             </div>
